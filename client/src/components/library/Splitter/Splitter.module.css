@@ -1,0 +1,52 @@
+.splitter {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.direction-horizontal {
+  flex-direction: row;
+}
+
+.direction-vertical {
+  flex-direction: column;
+}
+
+.panel {
+  overflow: hidden;
+  position: relative;
+}
+
+.handle {
+  background-color: hsl(20, 5.9%, 90%);
+  transition: background-color 0.2s ease-in-out;
+  position: relative;
+  z-index: 1;
+}
+
+.handle:hover {
+  background-color: hsl(134, 61%, 41%);
+}
+
+.handle-horizontal {
+  width: 4px;
+  cursor: col-resize;
+}
+
+.handle-vertical {
+  height: 4px;
+  cursor: row-resize;
+}
+
+.dragging {
+  user-select: none;
+}
+
+.dragging .handle {
+  background-color: hsl(134, 61%, 41%);
+}
+
+.dragging .panel {
+  pointer-events: none;
+}

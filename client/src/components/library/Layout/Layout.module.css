@@ -1,0 +1,51 @@
+.layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: hsl(60, 4.8%, 95.9%);
+}
+
+.header {
+  background-color: hsl(0, 0%, 100%);
+  border-bottom: 1px solid hsl(20, 5.9%, 90%);
+  padding: 0 1rem;
+  flex-shrink: 0;
+}
+
+.sider {
+  background-color: hsl(0, 0%, 100%);
+  border-right: 1px solid hsl(20, 5.9%, 90%);
+  flex-shrink: 0;
+  transition: width 0.2s ease-in-out;
+}
+
+.sider.collapsed {
+  overflow: hidden;
+}
+
+.content {
+  flex: 1;
+  padding: 1rem;
+  background-color: hsl(0, 0%, 100%);
+  overflow: auto;
+}
+
+.footer {
+  background-color: hsl(0, 0%, 100%);
+  border-top: 1px solid hsl(20, 5.9%, 90%);
+  padding: 1rem;
+  flex-shrink: 0;
+}
+
+/* Layout combinations */
+.layout .header + .layout {
+  flex-direction: row;
+}
+
+.layout .layout {
+  flex: 1;
+}
+
+.layout .layout .content {
+  flex: 1;
+}

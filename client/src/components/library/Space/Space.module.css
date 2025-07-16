@@ -1,0 +1,55 @@
+.space {
+  display: flex;
+}
+
+/* Direction */
+.direction-horizontal {
+  flex-direction: row;
+}
+
+.direction-vertical {
+  flex-direction: column;
+}
+
+/* Size */
+.size-xs {
+  gap: 0.5rem;
+}
+
+.size-sm {
+  gap: 0.75rem;
+}
+
+.size-md {
+  gap: 1rem;
+}
+
+.size-lg {
+  gap: 1.5rem;
+}
+
+.size-xl {
+  gap: 2rem;
+}
+
+/* Align */
+.align-start {
+  align-items: flex-start;
+}
+
+.align-end {
+  align-items: flex-end;
+}
+
+.align-center {
+  align-items: center;
+}
+
+.align-baseline {
+  align-items: baseline;
+}
+
+/* Wrap */
+.wrap {
+  flex-wrap: wrap;
+}

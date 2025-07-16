@@ -1,0 +1,75 @@
+.divider {
+  border: none;
+  background-color: hsl(20, 5.9%, 90%);
+}
+
+/* Orientation */
+.orientation-horizontal {
+  height: 1px;
+  width: 100%;
+}
+
+.orientation-vertical {
+  width: 1px;
+  height: 100%;
+}
+
+/* Variant */
+.variant-solid {
+  background-color: hsl(20, 5.9%, 90%);
+}
+
+.variant-dashed {
+  background: none;
+  border-top: 1px dashed hsl(20, 5.9%, 90%);
+}
+
+.variant-dotted {
+  background: none;
+  border-top: 1px dotted hsl(20, 5.9%, 90%);
+}
+
+/* Spacing */
+.spacing-xs {
+  margin: 0.5rem 0;
+}
+
+.spacing-sm {
+  margin: 0.75rem 0;
+}
+
+.spacing-md {
+  margin: 1rem 0;
+}
+
+.spacing-lg {
+  margin: 1.5rem 0;
+}
+
+.spacing-xl {
+  margin: 2rem 0;
+}
+
+/* With text */
+.withText {
+  display: flex;
+  align-items: center;
+  background: none;
+  height: auto;
+}
+
+.withText::before,
+.withText::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background-color: hsl(20, 5.9%, 90%);
+}
+
+.text {
+  padding: 0 1rem;
+  font-size: 0.875rem;
+  color: hsl(25, 5.3%, 44.7%);
+  background-color: hsl(0, 0%, 100%);
+  white-space: nowrap;
+}

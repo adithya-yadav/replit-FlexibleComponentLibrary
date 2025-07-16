@@ -1,0 +1,82 @@
+.floatButton {
+  position: fixed;
+  bottom: 1rem;
+  right: 1rem;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  outline: none;
+}
+
+.floatButton:hover:not(.disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+}
+
+.floatButton:active:not(.disabled) {
+  transform: translateY(0);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.floatButton:focus {
+  box-shadow: 0 0 0 2px hsl(134, 61%, 85%);
+}
+
+/* Sizes */
+.size-sm {
+  width: 2.5rem;
+  height: 2.5rem;
+  font-size: 0.875rem;
+}
+
+.size-md {
+  width: 3rem;
+  height: 3rem;
+  font-size: 1rem;
+}
+
+.size-lg {
+  width: 3.5rem;
+  height: 3.5rem;
+  font-size: 1.125rem;
+}
+
+/* Shapes */
+.shape-circle {
+  border-radius: 50%;
+}
+
+.shape-square {
+  border-radius: 8px;
+}
+
+/* Types */
+.type-primary {
+  background-color: hsl(134, 61%, 41%);
+  color: white;
+}
+
+.type-primary:hover:not(.disabled) {
+  background-color: hsl(134, 68%, 33%);
+}
+
+.type-default {
+  background-color: white;
+  color: hsl(20, 14.3%, 4.1%);
+  border: 1px solid hsl(20, 5.9%, 90%);
+}
+
+.type-default:hover:not(.disabled) {
+  background-color: hsl(60, 4.8%, 95.9%);
+}
+
+/* States */
+.disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
